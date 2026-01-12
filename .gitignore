@@ -31,7 +31,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
 
 # vercel
 .vercel
@@ -57,7 +56,6 @@ server.log
 /db/
 
 # IDE
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -93,3 +91,4 @@ dist/
 # Cache
 .cache/
 .parcel-cache/
+config.bat
